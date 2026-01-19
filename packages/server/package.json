@@ -21,7 +21,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@hono/node-server": "^1.19.7",
+    "@hono/node-server": "^1.19.9",
     "@realtime-message/shared": "*",
     "@upstash/redis": "^1.35.7",
     "dotenv": "^17.2.3",
